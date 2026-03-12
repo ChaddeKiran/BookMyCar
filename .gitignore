@@ -1,0 +1,5 @@
+.idea/
+backend/target/
+frontend/node_modules/
+*.log
+.env
