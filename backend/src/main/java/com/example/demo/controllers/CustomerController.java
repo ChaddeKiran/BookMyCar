@@ -18,7 +18,7 @@ import com.example.demo.entities.DummyCustomer;
 import com.example.demo.services.CustomerService;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = {"http://localhost:3000", "http://localhost:3002", "http://127.0.0.1:3002"})
 public class CustomerController {
 	@Autowired
 	private CustomerService cservice;

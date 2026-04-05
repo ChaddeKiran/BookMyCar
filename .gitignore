@@ -1,5 +1,40 @@
 .idea/
-backend/target/
-frontend/node_modules/
+.vscode/
+*.iml
+*.class
+*.jar
+*.war
 *.log
-.env
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Java build / Maven
+backend/target/
+**/target/
+**/out/
+**/generated-sources/
+
+# Node / frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Docker / environment
+.env*
+docker-compose.override.yml
+docker-compose.yaml
+
+
+# OS files
+*.orig
+
+#Database files
+*.db
+*.sql
+mysql_data/
+postgres_data/
+mysql-init/
+postgres-init/
